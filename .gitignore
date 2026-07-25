@@ -1,0 +1,10 @@
+.env
+dist/
+coverage/
+node_modules/
+*.log
+.DS_Store
+*.patch-e 
+# Generated API reference (deno task doc)
+docs/api/
+test/.tmp/
